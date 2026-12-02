@@ -1,0 +1,6 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+fastai==2.8.12
+voila
+ipywidgets>=8
